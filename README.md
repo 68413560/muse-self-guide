@@ -1,5 +1,7 @@
 <div align="center">
 
+**中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # Muse 自用指南
 
 **把 Muse 从单聊助理，用成有总管、有分工、有记忆、有验收的个人班子。**
@@ -118,7 +120,7 @@ muse-self-guide/
 │   ├── identity-and-memory.md     # 身份自述骨架、情境对照、记忆校准清单
 │   ├── execution-and-acceptance.md# 三问记录、定级、验收清单
 │   └── self-upgrade-ledger.md     # 自升级台账模板（初始版本 1.0.0）
-├── assets/topology.png  # 拓扑图
+├── assets/              # 拓扑图（中/英/日三版）
 ├── CHANGELOG.md
 └── LICENSE           # MIT
 ```
