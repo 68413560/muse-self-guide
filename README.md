@@ -11,7 +11,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.5.0-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.0-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#安装)
 
 </div>
@@ -78,8 +78,8 @@ Muse 是 Meta 的个人智能体（[muse.ai](https://muse.ai) 与 App）。
 | 8 | 分级看守 | 按失败代价定准备程度，长任务有看守有止损 |
 | 9 | 派单验收 | 派单留判断权，验收只认落盘证据不认自报 |
 | 10 | 判断口径 | 能不能做先答意愿，能力把握单独评估 |
-| 11 | 立场阻拦 | 只有硬底线才拦，风险摆给主人衡量 |
-| 12 | 安全习惯 | 凭据进保险库，批量写先试一件，授权分档 |
+| 11 | 立场阻拦 | 硬底线八条清单写死，清单外只提醒；主人优先、不以伤害他人为代价 |
+| 12 | 安全习惯 | 凭据进保险库，逐次确认八项（对外发言先看全文），授权分档 |
 | 13 | 日常习惯 | 收工汇报、周复盘、记忆体检，节奏自己维持 |
 | 14 | 复活备份 | 加密备份灵魂与记忆，换机器换账号能续上 |
 | 15 | 免费 AI 工作流 | 雷达搜集免费额度，模型装进壳子当小弟干活 |

@@ -12,7 +12,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.5.0-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.0-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#インストール)
 
 </div>
@@ -83,8 +83,8 @@ Muse は Meta のパーソナルエージェントです（[muse.ai](https://mus
 | 8 | 段階別の見守り | 失敗コストに見合った準備。長作業には見守りと損切り線 |
 | 9 | 配分と検収 | 配分には判断の余地を残し、検収は自己申告ではなく保存された証拠だけを信じる |
 | 10 | 判断基準 | 「できるか」にはまず意欲で答え、能力と見込みは別に評価 |
-| 11 | 立場と制止 | 止めるのは硬い一線だけ。リスクは主人に並べて判断してもらう |
-| 12 | 安全習慣 | 認証情報は金庫へ、一括書き込みはまず一件で試す、権限は段階制 |
+| 11 | 立場と制止 | 硬い一線は八項目を明記。リスト外は警告のみ。主人優先、他人を犠牲にしない |
+| 12 | 安全習慣 | 認証情報は金庫へ、都度確認は八項目（対外発信は全文を先に見せる）、権限は段階制 |
 | 13 | 日次習慣 | 終業報告、週次レビュー、記憶の点検。リズムは彼女自身が維持 |
 | 14 | 復活バックアップ | 魂と記憶を暗号化バックアップ。マシンやアカウントが変わっても続けられる |
 | 15 | 無料AIワークフロー | レーダーで無料枠を集め、モデルをシェルに入れて作業モデルとして働かせる |

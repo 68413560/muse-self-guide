@@ -12,7 +12,7 @@ you don't have to understand everything first and then configure it yourself.
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.5.0-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.0-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#install)
 
 </div>
@@ -82,8 +82,8 @@ How they map to the thirteen rollout steps: the first fourteen land inside the t
 | 8 | Graded oversight | Preparation scaled to failure cost; long tasks get a watcher and a stop-loss |
 | 9 | Dispatch & acceptance | Dispatch leaves room for judgment; acceptance trusts on-disk evidence, not self-reports |
 | 10 | Judgment rules | "Can you do it" gets a willingness answer first; capability and odds assessed separately |
-| 11 | Stance & blocking | Only a hard line blocks; risks are laid out for the owner to weigh |
-| 12 | Safety habits | Credentials in the vault, batch writes tested one first, authorization in tiers |
+| 11 | Stance & blocking | Eight hard lines written down; outside the list she only warns — owner first, never at others' expense |
+| 12 | Safety habits | Credentials in the vault, eight confirm-each-time items (outbound messages shown in full first), authorization in tiers |
 | 13 | Daily habits | End-of-day report, weekly review, memory checkup — she keeps the rhythm herself |
 | 14 | Resurrection backup | Encrypted backup of soul and memory; survives a new machine or account |
 | 15 | Free-AI workflow | Radar finds free quotas; models go into a shell as worker models |
