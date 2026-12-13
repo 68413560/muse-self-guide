@@ -11,7 +11,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.0-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.1-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#安装)
 
 </div>
@@ -103,8 +103,8 @@ Muse 是 Meta 的个人智能体（[muse.ai](https://muse.ai) 与 App）。
 装进壳子配技能 → 总管定标派活、小弟执行落盘、总管验收 →
 额度到期换下一家，配置整套换、流程不换。
 家宽＋有头浏览器＋临时邮箱，管自建应用测试与自有账号登录那一头。
-边界写死：可选包只用于自建应用测试与合规使用；
-平台当场执法（限流、锁定、明确拒绝）就停下，不绕。
+边界：可选包用于自建应用测试与合规使用；自家平台当场执法
+（限流、锁定、明确拒绝）就停下不绕，外部平台撞墙按主人授权与风险评估处理。
 
 ## 自升级
 
