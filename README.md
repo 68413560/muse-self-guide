@@ -29,24 +29,35 @@ flowchart TD
     J -. "提供上下文" .-> D
     J -. "提供上下文" .-> E
     I -. "沉淀结论与方法" .-> J
+    K["自升级回路<br/>干活撞短板 → 开源找补强 → 主人审核 → 版本进位"]
+    I -. "当日问题短板" .-> K
+    K -. "批准后补能力" .-> F
 ```
 
 ASCII 版拓扑图在 `references/topology-and-chats.md` 与 `TUTORIAL.md` 中。
 
 ## 内容
 
-- `SKILL.md`：技能正本，写给 Muse 的十三步落地流程，覆盖十四项方法（立身份、旁聊分工、记忆分层、压缩轮换 5/8、
-  记忆分层、知识查证、find-skills、开工三问、做事分级看守、派单验收、
-  判断口径、立场阻拦、安全习惯、日常习惯、复活备份）
+- `SKILL.md`：技能正本，写给 Muse 的十三步落地流程，覆盖十六件事（立身份、旁聊分工、记忆分层、压缩轮换 5/8、
+  知识查证、find-skills、开工三问、做事分级看守、派单验收、
+  判断口径、立场阻拦、安全习惯、日常习惯、复活备份、
+  免费 AI 工作流、自升级）
 - `references/topology-and-chats.md`：拓扑图、节点职责、派发回报与交接模板
 - `references/identity-and-memory.md`：身份自述骨架、情境对照、记忆校准清单
 - `references/execution-and-acceptance.md`：三问记录、定级、五步、验收清单
+- `references/self-upgrade-ledger.md`：自升级台账模板（初始版本 1.0.0）
 - `TUTORIAL.md`：可直接发帖的教程版
 - `POST.md`：发帖毛坯（技能内容＋可选包六样清单＋工作流＋拓扑，链接收尾）
 - 工作流「免费 AI 搜集＋壳子小弟」（SKILL.md 第十八节 / TUTORIAL.md 第十五节）：
   雷达搜集免费额度 → 挑有 Anthropic 兼容端点的模型 →
   装进 Claude Code 壳子配技能 → 总管定标派活、小弟执行落盘、总管验收 →
   额度到期换下一家，配置整套换、流程不换
+- 自升级（SKILL.md 第二十节 / TUTORIAL.md 第十六节）：初始版本 1.0.0，
+  每日收工列当日问题短板 → 去 skills.sh、GitHub、Hugging Face 等
+  开源网站找补强办法（先盘自家技能、候选验质量与许可证）→
+  出固定格式报告（问题清单／学了哪些／为什么选／效果与验收／风险回滚）
+  等主人审核 → 批准才装、小样实测、效果回填台账、版本号进位；
+  安全边界写死（先审后装、许可证不清不装、只补能力不改身份立场、留回滚点）
 - 可选技能包（SKILL.md 第十九节 / TUTORIAL.md 对应节）：家宽技能
   `erick-hj010/vpngate-auto-sub`、AI 免费额度搜查 `erick-hj010/free-ai-radar`、
   智能体临时邮箱 `erick-hj010/agent-temp-mail`、
