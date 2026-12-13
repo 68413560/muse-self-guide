@@ -12,7 +12,7 @@ you don't have to understand everything first and then configure it yourself.
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.1-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.2-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#install)
 
 </div>
@@ -22,6 +22,8 @@ you don't have to understand everything first and then configure it yourself.
 ```bash
 npx skills add erick-hj010/muse-self-guide
 ```
+
+> Zero executable code in this repo (Markdown + topology images only): audit read-only first, roll out only after the owner approves, optional skills are never installed by default. See [SECURITY.md](SECURITY.md).
 
 Then say one sentence to her:
 

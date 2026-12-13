@@ -12,7 +12,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.1-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.2-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#インストール)
 
 </div>
@@ -22,6 +22,8 @@
 ```bash
 npx skills add erick-hj010/muse-self-guide
 ```
+
+> 本リポジトリは実行コードゼロ（Markdown＋トポロジー図のみ）：まず読み取り専用で監査し、オーナーの承認後に導入、任意スキルは既定で入りません。詳しくは [SECURITY.md](SECURITY.md)。
 
 入れたら、一言だけ伝えてください。
 

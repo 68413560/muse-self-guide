@@ -11,7 +11,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.1-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.2-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#安装)
 
 </div>
@@ -21,6 +21,8 @@
 ```bash
 npx skills add erick-hj010/muse-self-guide
 ```
+
+> 本仓零可执行代码（纯 Markdown＋拓扑图）：先只读审计、主人点头再落地，可选包默认不装。详见 [SECURITY.md](SECURITY.md)。
 
 装好后对她说一句：
 
