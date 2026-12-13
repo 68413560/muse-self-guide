@@ -47,7 +47,6 @@ ASCII 版拓扑图在 `references/topology-and-chats.md` 与 `TUTORIAL.md` 中�
 - `references/execution-and-acceptance.md`：三问记录、定级、五步、验收清单
 - `references/self-upgrade-ledger.md`：自升级台账模板（初始版本 1.0.0）
 - `TUTORIAL.md`：可直接发帖的教程版
-- `POST.md`：发帖毛坯（技能内容＋可选包六样清单＋工作流＋拓扑，链接收尾）
 - 工作流「免费 AI 搜集＋壳子小弟」（SKILL.md 第十八节 / TUTORIAL.md 第十五节）：
   雷达搜集免费额度 → 挑有 Anthropic 兼容端点的模型 →
   装进 Claude Code 壳子配技能 → 总管定标派活、小弟执行落盘、总管验收 →
