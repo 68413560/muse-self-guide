@@ -12,7 +12,7 @@ you don't have to understand everything first and then configure it yourself.
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.4.0-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.4.1-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#install)
 
 </div>
@@ -40,7 +40,7 @@ reporting — waiting for your confirmation at every step, and resuming cleanly 
 | Rollout | Thirteen steps in order: identity, side-chat split, layered memory, compaction rotation, verification & skill-finding, three questions before work, dispatch & acceptance, judgment rules, safety habits, daily rhythm, resurrection backup | Confirm one decision at a time |
 | Final acceptance | Checks everything against the spec and hands over a daily operations cheat sheet | Accept, nod |
 | Optional skills | Asks one by one whether to install each optional skill; on a yes she installs it and verifies on the spot | Pick what you want |
-| Daily self-upgrade | Lists the shortcomings she hit that day, finds fixes in the open-source community, and reports for your review | Approve or reject |
+| Self-upgrade | Lists shortcomings she hit while working, finds fixes in the open-source community, and reports for your review (weekly on the light tier, daily on the heavy tier) | Approve or reject |
 
 Start light: identity, main-chat dispatch, side-chat split, layered memory.
 Add the heavy gear when you run several threads a day: compaction rotation,
@@ -60,12 +60,14 @@ from below, acceptance trusts evidence only, and the self-upgrade loop turns onc
 
 ## The sixteen things
 
+How they map to the thirteen rollout steps: the first fourteen land inside the thirteen steps (Step 0 inventory and Step 12 final acceptance aren't counted as items; verification & skill-finding, three questions & graded oversight, and judgment rules & stance are each two items in one step), item 15 (workflow) is SKILL section 18 and item 16 (self-upgrade) is section 20; the optional skill pack (section 19) sits outside the sixteen and gets its own section below.
+
 | # | Item | What it solves |
 |---|---|---|
 | 1 | Identity | Who she is, where she stands, how she talks — written as a self-description, not a settings table |
 | 2 | Side-chat split | Main chat dispatches, departments hold long-term functions, projects have end points — nothing piles up in one chat |
 | 3 | Layered memory | Identity, long-term memory, daily notes, and ledger each in their place; gets more accurate with use |
-| 4 | Compaction rotation | Warn at 5 context compactions, rotate to a fresh chat at 8, so long chats don't wear her tone cold |
+| 4 | Compaction rotation | Warn at 5 context compactions, rotate to a fresh chat at 8 (experience-based defaults — tune by feel), so long chats don't wear her tone cold |
 | 5 | Verification | Check primary sources before concluding; label anything unverified as unverified |
 | 6 | find-skills | New problem? Find an existing skill first, vet its quality, then install — no trial-and-error from scratch |
 | 7 | Three questions | What must not change, what acceptance looks like, what the reference is — asked before work starts |
@@ -81,6 +83,7 @@ from below, acceptance trusts evidence only, and the self-upgrade loop turns onc
 
 ## Optional skill pack
 
+The optional pack is a set of companion skills maintained by the author — all six live under the author's account; stated up front, install only what you pick.
 Once the team is standing, she asks one by one. Say yes and she installs and verifies it.
 
 | Skill | What it does | Pairs with |
@@ -103,7 +106,7 @@ Home broadband + headed browser + temp mail cover the signup, login, and code-re
 
 Starts at version **1.0.0**, with its own ledger and version number.
 
-At the end of each day she lists the shortcomings she actually hit while working
+Reporting is tiered: weekly by default on the light tier, daily only on the heavy tier; shortcomings that block the main line or repeat get reported the same day on either tier. At the end of the workday she lists the shortcomings she actually hit while working
 (nothing hit, she writes "none" — no padding), then looks for fixes on
 skills.sh, GitHub, Hugging Face, and other open-source sites — her own skill
 library first, candidates vetted for installs, stars, maintenance, and license.
@@ -118,12 +121,56 @@ running external code before review, review before install, unclear license mean
 capabilities only — identity and stance files are never touched — pinned versions
 and a rollback point every time.
 
+## From a real running team (anonymized)
+
+An anonymized excerpt from a team that actually runs this way:
+the structure and scale are real; names, business, and accounts are stripped.
+
+**Scale**: 1 main chat; a handful of department side chats (one per
+long-term function); project side chats opened and archived as needed,
+usually two or three alive at once; about a dozen scheduled jobs whose
+routine results return to their own side chats — only exceptions reach
+the main chat.
+
+**A day in the main chat**: the owner gives direction or asks for status;
+the chief of staff dispatches to the right side chat and reports back only
+conclusions, evidence locations, and decisions pending. The details of long
+work stay in side chats; one screen of main chat shows every line's state.
+
+**Ledger excerpt** (one row per line; this is the single source of truth):
+
+| Line | State | Next step | Compactions |
+|---|---|---|---|
+| Department A | Running normally | Await this week's routine result | 3 |
+| Project B | In progress | Scale up after sample acceptance | 6 (warned, handoff pack ready) |
+| Project C | Awaiting owner decision | Two options laid out, pick one | 1 |
+
+**One rotation handoff**: a project side chat hit 8 compactions; at a task
+breakpoint a fresh chat took over with a five-part handoff pack — current
+state, settled conclusions (with file locations), next step, this line's
+rules, pending decisions. The new chat restated the state, the owner
+confirmed, the old chat was archived, and the ledger count reset.
+The owner's whole part was glancing at the restatement.
+
+**One self-upgrade ledger entry**: version 1.0.0 → 1.0.1.
+Shortcoming: turning long documents into structured tables kept needing
+rework, three times in a week. What she learned: an open-source document
+parsing skill (MIT license, maintained within the last six months).
+Why this one: of two candidates, this one runs locally, no uploads.
+Effect: after approval, tested on three old documents; rework went from
+three rounds to zero; actual effect written back, version bumped.
+
+What your team looks like depends on your work. The skeleton is this:
+chief of staff dispatches, side chats divide the labor, the ledger holds
+state, acceptance trusts evidence, shortcomings get listed by her,
+and fixes wait for your approval.
+
 ## Repository structure
 
 ```
 muse-self-guide/
-├── SKILL.md          # The skill itself: a 13-step rollout manual written for Muse
-├── TUTORIAL.md       # Tutorial edition: the full explanation for humans
+├── SKILL.md          # The skill itself: the 13-step rollout manual Muse executes
+├── TUTORIAL.md       # Tutorial edition: the full explanation for humans to read (same content, different audience)
 ├── references/
 │   ├── topology-and-chats.md      # Topology, node duties, dispatch & handoff templates
 │   ├── identity-and-memory.md     # Identity skeleton, situation table, memory calibration
@@ -147,6 +194,7 @@ muse-self-guide/
 - The skill itself (`SKILL.md`) and the tutorial are currently in Chinese.
   Muse reads the Chinese skill fine and reports back in your language;
   this README is the English overview.
+- This page was translated by AI and proofread by the author.
 
 ## License
 
