@@ -11,7 +11,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.4.1-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.5.0-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#安装)
 
 </div>
@@ -30,12 +30,20 @@ npx skills add erick-hj010/muse-self-guide
 就这一句。剩下的她来：盘点、提问、备份、落地、验证、汇报，
 每一步都等你确认才往下走，中断了能断点续装。
 
+## Muse 是什么，谁能用
+
+Muse 是 Meta 的个人智能体（[muse.ai](https://muse.ai) 与 App）。
+本技能为 Muse 设计，经 `npx skills add` 安装，她读了自己落地。
+其他支持技能的智能体（Claude Code、Codex、Cursor 等）未实测——
+方法本身可迁移，把文中的 Muse 换成你自己智能体的名字也能用，
+但旁聊、记忆等原生能力对应关系需自行对位，未测不冒充已测。
+
 ## 装上之后会发生什么
 
 | 阶段 | 她做什么 | 你做什么 |
 |---|---|---|
 | 盘点 | 查清现有身份、记忆、旁聊、技能、定时任务，报一张清单 | 看一眼，有没有说错 |
-| 落地 | 十三步逐个推进：立身份、分旁聊、记忆分层、压缩轮换、查证找技能、开工三问、派单验收、判断口径、安全习惯、日常节奏、复活备份 | 一次确认一个决定 |
+| 落地 | 十三步逐个推进：第 0 步盘点、立身份、分旁聊、记忆分层、压缩轮换、查证找技能、开工三问与分级、派单验收、判断口径与立场、安全习惯、日常节奏、复活备份、第 12 步总验收 | 一次确认一个决定 |
 | 总验收 | 对照定标逐项核对，交接日常运行速查 | 验收，点头 |
 | 可选技能 | 逐个问你装不装可选包，点头她代装、装完当场验证 | 挑想要的 |
 | 自升级 | 列干活撞到的短板，去开源社区找补强办法，出报告等你审核（轻档周报、重档日报） | 批准或否决 |
@@ -56,7 +64,7 @@ npx skills add erick-hj010/muse-self-guide
 
 ## 十六件事
 
-与落地十三步的对应：前十四件在十三步内落地（第 0 步盘点与第 12 步总验收不单独计件；查证与找技能、开工三问与分级看守、判断口径与立场阻拦各是一步两件），第 15 件工作流在 SKILL 第十八节、第 16 件自升级在第二十节；可选技能包（第十九节）不在十六件内，单列在下。
+与落地十三步的对应：前十四件在十三步内落地（第 0 步盘点与第 12 步总验收不单独计件；查证与找技能、开工三问与分级看守、判断口径与立场阻拦各是一步两件），第 15 件工作流与第 16 件自升级的细则在 `references/`（SKILL 正文只留指针）；可选技能包不在十六件内，单列在下。
 
 | # | 事项 | 解决什么 |
 |---|---|---|
@@ -84,21 +92,25 @@ npx skills add erick-hj010/muse-self-guide
 
 | 技能 | 干什么 | 配套 |
 |---|---|---|
-| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) 家宽技能 | 住宅 IP 出口订阅，钉死入口 | 先装 |
-| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) 有头浏览器 | 真窗口＋持久登录态，走家宽过风控墙 | 配家宽 |
+| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) 家宽技能 | 固定住宅网络出口，入口钉死 | 先装 |
+| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) 有头浏览器 | 真窗口＋持久登录态，稳定的自有登录环境 | 配家宽 |
 | [free-ai-radar](https://github.com/erick-hj010/free-ai-radar) AI 免费额度搜查 | 现在什么免费能领，绑卡单独标 | 配壳子 |
 | [claude-shell-agent](https://github.com/erick-hj010/claude-shell-agent) 克劳德壳子小弟 | 免费模型装进 Claude Code 壳子干苦力活 | 配雷达 |
-| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) 智能体临时邮箱 | 她自己建测试箱、收验证码、抠激活链接 | — |
+| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) 智能体临时邮箱 | 自建应用测试收件箱，收验证码、抠激活链接 | — |
 | [fish-tts-free](https://github.com/erick-hj010/fish-tts-free) Fish 免费配音 | s3-pro-free 注册流＋调用，旗舰模型免费档 | 限时窗口 |
 
 工作流一条线：雷达搜集免费额度 → 挑有 Anthropic 兼容端点的模型 →
 装进壳子配技能 → 总管定标派活、小弟执行落盘、总管验收 →
 额度到期换下一家，配置整套换、流程不换。
-家宽＋有头浏览器＋临时邮箱，管注册、登录、收码那一头。
+家宽＋有头浏览器＋临时邮箱，管自建应用测试与自有账号登录那一头。
+边界写死：可选包只用于自建应用测试与合规使用；
+平台当场执法（限流、锁定、明确拒绝）就停下，不绕。
 
 ## 自升级
 
-初始版本 **1.0.0**，有自己的台账和版本号。
+能力台账初始版本 **cap-1.0.0**，有自己的台账和版本号——
+与本仓库版本号是两套：仓版本记方法修订，cap 版本记你的班子补过多少次短板。
+本周期无短板就不联网搜索，只记一行「无」。
 
 报告节奏分档：轻档默认周报，重档才日报；阻塞主线或同类重复撞上的短板，哪档都当日报。收工时她列干活真撞上的问题短板（没问题写无，不凑数），
 去 skills.sh、GitHub、Hugging Face 等开源网站找对应补强办法——
@@ -139,12 +151,15 @@ npx skills add erick-hj010/muse-self-guide
 主人确认无误，旧聊归档，台账压缩次数归零重记。
 整个过程主人只看了一眼复述。
 
-**自升级台账一条**：版本 1.0.0 → 1.0.1。
+**自升级台账一条**：能力台账 cap-1.0.0 → cap-1.0.1。
 短板：长文档转结构化表格老返工，一周撞了三次。
 学了什么：开源社区一个文档解析技能（许可证 MIT，近半年有维护）。
 为什么选：对比两个候选，这个本地运行、不用上传文件。
 效果：批准安装后拿三份旧文档实测，返工从三次降到零，
 实际效果回填台账，版本号进位。
+
+更多脱敏样例在 [`examples/`](examples/)：第 0 步盘点清单、
+两份身份草稿对比、五字段交接包、自升级报告、验收场景表。
 
 装完你的班子长什么样，取决于你的活；
 骨架就是这一套：总管调度、旁聊分工、台账记状态、验收认证据、
@@ -160,7 +175,11 @@ muse-self-guide/
 │   ├── topology-and-chats.md      # 拓扑图、节点职责、派发与交接模板
 │   ├── identity-and-memory.md     # 身份自述骨架、情境对照、记忆校准清单
 │   ├── execution-and-acceptance.md# 三问记录、定级、验收清单
-│   └── self-upgrade-ledger.md     # 自升级台账模板（初始版本 1.0.0）
+│   ├── daily-quickref.md          # 日常运行速查（按需读）
+│   ├── workflow-and-optional.md   # 工作流与可选技能包细则（按需读）
+│   ├── self-upgrade.md            # 自升级细则（按需读）
+│   └── self-upgrade-ledger.md     # 自升级台账模板（能力台账 cap-1.0.0）
+├── examples/              # 脱敏样例：盘点清单/身份草稿/交接包/自升级报告/验收场景
 ├── assets/              # 拓扑图（中/英/日三版）
 ├── CHANGELOG.md
 └── LICENSE           # MIT

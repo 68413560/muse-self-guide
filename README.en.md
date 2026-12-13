@@ -12,7 +12,7 @@ you don't have to understand everything first and then configure it yourself.
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.4.1-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.5.0-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#install)
 
 </div>
@@ -32,12 +32,20 @@ Then say one sentence to her:
 That's it. She handles the rest — inventory, questions, backups, rollout, verification,
 reporting — waiting for your confirmation at every step, and resuming cleanly if interrupted.
 
+## What Muse is, and who can use this
+
+Muse is Meta's personal agent ([muse.ai](https://muse.ai) and the app).
+This skill is designed for Muse and installed via `npx skills add`; she reads it and rolls it out herself.
+Other skill-capable agents (Claude Code, Codex, Cursor, …) are **untested** —
+the method itself transfers: swap "Muse" for your own agent's name and it still works,
+but native features like side chats and memory need mapping by hand. Untested is stated as untested.
+
 ## What happens after install
 
 | Stage | What she does | What you do |
 |---|---|---|
 | Inventory | Checks your current identity, memory, side chats, skills, and schedules, and reports a list | Skim it for anything wrong |
-| Rollout | Thirteen steps in order: identity, side-chat split, layered memory, compaction rotation, verification & skill-finding, three questions before work, dispatch & acceptance, judgment rules, safety habits, daily rhythm, resurrection backup | Confirm one decision at a time |
+| Rollout | Thirteen steps in order: Step 0 inventory, identity, side-chat split, layered memory, compaction rotation, verification & skill-finding, three questions & graded oversight, dispatch & acceptance, judgment rules & stance, safety habits, daily rhythm, resurrection backup, Step 12 final acceptance | Confirm one decision at a time |
 | Final acceptance | Checks everything against the spec and hands over a daily operations cheat sheet | Accept, nod |
 | Optional skills | Asks one by one whether to install each optional skill; on a yes she installs it and verifies on the spot | Pick what you want |
 | Self-upgrade | Lists shortcomings she hit while working, finds fixes in the open-source community, and reports for your review (weekly on the light tier, daily on the heavy tier) | Approve or reject |
@@ -60,7 +68,7 @@ from below, acceptance trusts evidence only, and the self-upgrade loop turns onc
 
 ## The sixteen things
 
-How they map to the thirteen rollout steps: the first fourteen land inside the thirteen steps (Step 0 inventory and Step 12 final acceptance aren't counted as items; verification & skill-finding, three questions & graded oversight, and judgment rules & stance are each two items in one step), item 15 (workflow) is SKILL section 18 and item 16 (self-upgrade) is section 20; the optional skill pack (section 19) sits outside the sixteen and gets its own section below.
+How they map to the thirteen rollout steps: the first fourteen land inside the thirteen steps (Step 0 inventory and Step 12 final acceptance aren't counted as items; verification & skill-finding, three questions & graded oversight, and judgment rules & stance are each two items in one step), items 15 (workflow) and 16 (self-upgrade) live in `references/` (SKILL keeps pointers only); the optional skill pack sits outside the sixteen and gets its own section below.
 
 | # | Item | What it solves |
 |---|---|---|
@@ -88,11 +96,11 @@ Once the team is standing, she asks one by one. Say yes and she installs and ver
 
 | Skill | What it does | Pairs with |
 |---|---|---|
-| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) Home-broadband exit | Residential-IP exit subscription with pinned endpoints | Install first |
-| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) Headed browser | Real window + persistent login state, exits via home broadband past risk walls | Home broadband |
+| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) Home-broadband exit | Fixed residential network exit, pinned endpoints | Install first |
+| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) Headed browser | Real window + persistent login state — a stable login environment of her own | Home broadband |
 | [free-ai-radar](https://github.com/erick-hj010/free-ai-radar) Free AI quota radar | What is free to claim right now, card-required items flagged separately | Shell |
 | [claude-shell-agent](https://github.com/erick-hj010/claude-shell-agent) Claude shell worker | Puts a free model inside a Claude Code shell to do the heavy lifting | Radar |
-| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) Agent temp mail | She creates test inboxes herself, receives codes, extracts activation links | — |
+| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) Agent temp mail | Test inboxes for your own apps: receive codes, extract activation links | — |
 | [fish-tts-free](https://github.com/erick-hj010/fish-tts-free) Fish free TTS | s3-pro-free signup flow + calls, flagship model on the free tier | Limited window |
 
 One workflow line: radar collects free quotas → pick a model with an
@@ -100,11 +108,16 @@ Anthropic-compatible endpoint → install it into the shell with skills →
 chief of staff sets the spec and dispatches, worker model executes to disk,
 chief of staff accepts → when a quota expires, swap in the next one;
 the whole config changes, the workflow doesn't.
-Home broadband + headed browser + temp mail cover the signup, login, and code-receiving end.
+Home broadband + headed browser + temp mail cover testing your own apps and signing in to your own accounts.
+Hard boundary: the optional pack is for testing your own apps and compliant use only;
+if a platform enforces on the spot (rate limit, lock, explicit refusal), she stops — no going around.
 
 ## Self-upgrade
 
-Starts at version **1.0.0**, with its own ledger and version number.
+The capability ledger starts at **cap-1.0.0**, with its own ledger and version number —
+a separate track from this repo's version: the repo version tracks method revisions,
+the cap version tracks how many shortcomings your team has patched.
+No shortcomings this cycle means no web searching — just one line: "none".
 
 Reporting is tiered: weekly by default on the light tier, daily only on the heavy tier; shortcomings that block the main line or repeat get reported the same day on either tier. At the end of the workday she lists the shortcomings she actually hit while working
 (nothing hit, she writes "none" — no padding), then looks for fixes on
@@ -152,13 +165,17 @@ rules, pending decisions. The new chat restated the state, the owner
 confirmed, the old chat was archived, and the ledger count reset.
 The owner's whole part was glancing at the restatement.
 
-**One self-upgrade ledger entry**: version 1.0.0 → 1.0.1.
+**One self-upgrade ledger entry**: capability ledger cap-1.0.0 → cap-1.0.1.
 Shortcoming: turning long documents into structured tables kept needing
 rework, three times in a week. What she learned: an open-source document
 parsing skill (MIT license, maintained within the last six months).
 Why this one: of two candidates, this one runs locally, no uploads.
 Effect: after approval, tested on three old documents; rework went from
 three rounds to zero; actual effect written back, version bumped.
+
+More anonymized samples live in [`examples/`](examples/): a Step 0 inventory,
+two identity drafts compared, a five-field handoff pack, a self-upgrade report,
+and an acceptance-scenario table. (Samples are in Chinese.)
 
 What your team looks like depends on your work. The skeleton is this:
 chief of staff dispatches, side chats divide the labor, the ledger holds
@@ -175,7 +192,11 @@ muse-self-guide/
 │   ├── topology-and-chats.md      # Topology, node duties, dispatch & handoff templates
 │   ├── identity-and-memory.md     # Identity skeleton, situation table, memory calibration
 │   ├── execution-and-acceptance.md# Three-question record, grading, acceptance checklist
-│   └── self-upgrade-ledger.md     # Self-upgrade ledger template (starts at 1.0.0)
+│   ├── daily-quickref.md          # Daily operations cheat sheet (read on demand)
+│   ├── workflow-and-optional.md   # Workflow & optional pack details (read on demand)
+│   ├── self-upgrade.md            # Self-upgrade details (read on demand)
+│   └── self-upgrade-ledger.md     # Self-upgrade ledger template (capability ledger cap-1.0.0)
+├── examples/              # Anonymized samples: inventory / identity drafts / handoff / report / scenarios
 ├── assets/topology.png  # Topology diagram
 ├── CHANGELOG.md
 └── LICENSE           # MIT
