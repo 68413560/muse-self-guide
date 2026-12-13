@@ -139,9 +139,9 @@ and a rollback point every time.
 An anonymized excerpt from a team that actually runs this way:
 the structure and scale are real; names, business, and accounts are stripped.
 
-**Scale**: 1 main chat; a handful of department side chats (one per
+**Scale**: 1 main chat; 5–8 department side chats (one per
 long-term function); project side chats opened and archived as needed,
-usually two or three alive at once; about a dozen scheduled jobs whose
+usually 2–4 alive at once; 10–20 scheduled jobs whose
 routine results return to their own side chats — only exceptions reach
 the main chat.
 
