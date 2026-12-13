@@ -42,6 +42,9 @@ ASCII 版拓扑图在 `references/topology-and-chats.md` 与 `TUTORIAL.md` 中�
 - `references/identity-and-memory.md`：身份自述骨架、情境对照、记忆校准清单
 - `references/execution-and-acceptance.md`：三问记录、定级、五步、验收清单
 - `TUTORIAL.md`：可直接发帖的教程版
+- 可选技能包（SKILL.md 第十八节 / TUTORIAL.md 对应节）：家宽技能
+  `erick-hj010/vpngate-auto-sub`、AI 免费额度搜查 `erick-hj010/free-ai-radar`、
+  智能体临时邮箱 `erick-hj010/agent-temp-mail`，外加外部工具指纹浏览器推荐
 
 ## 用法
 
