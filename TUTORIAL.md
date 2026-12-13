@@ -292,10 +292,13 @@ npx skills add erick-hj010/free-ai-radar
 只测自建应用，不收真实邮件。
 npx skills add erick-hj010/agent-temp-mail
 
-指纹浏览器：这件不是技能，是外部工具。
-你有多个账号要分开养，AdsPower 这类指纹浏览器
-能给每个账号一套隔离环境，指纹和 Cookie 互不串。
-去 adspower.com 自己下载注册，她帮你把账号和环境的对应关系记好。
+有头浏览器＋家宽出口：她自己能用的真浏览器窗口，
+配上面家宽技能的住宅 IP。
+无头浏览器老被网站弹人机验证、机房 IP 老被风控拦，
+换成真窗口加持久化档案（登录一次、复开免登录）走家宽出口，
+语言时区跟出口地区对齐，动作按真人节奏，墙就少了。
+先装家宽再装它，顺序别反。
+npx skills add erick-hj010/agent-headed-browser
 
 ---
 

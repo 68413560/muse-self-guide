@@ -44,7 +44,8 @@ ASCII 版拓扑图在 `references/topology-and-chats.md` 与 `TUTORIAL.md` 中�
 - `TUTORIAL.md`：可直接发帖的教程版
 - 可选技能包（SKILL.md 第十八节 / TUTORIAL.md 对应节）：家宽技能
   `erick-hj010/vpngate-auto-sub`、AI 免费额度搜查 `erick-hj010/free-ai-radar`、
-  智能体临时邮箱 `erick-hj010/agent-temp-mail`，外加外部工具指纹浏览器推荐
+  智能体临时邮箱 `erick-hj010/agent-temp-mail`、
+  有头浏览器＋家宽出口 `erick-hj010/agent-headed-browser`（与家宽配套，先装家宽）
 
 ## 用法
 
