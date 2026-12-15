@@ -12,7 +12,7 @@ you don't have to understand everything first and then configure it yourself.
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.2-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.3-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#install)
 
 </div>
@@ -98,12 +98,12 @@ Once the team is standing, she asks one by one. Say yes and she installs and ver
 
 | Skill | What it does | Pairs with |
 |---|---|---|
-| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) Home-broadband exit | Fixed residential network exit, pinned endpoints | Install first |
-| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) Headed browser | Real window + persistent login state — a stable login environment of her own | Home broadband |
-| [free-ai-radar](https://github.com/erick-hj010/free-ai-radar) Free AI quota radar | What is free to claim right now, card-required items flagged separately | Shell |
-| [claude-shell-agent](https://github.com/erick-hj010/claude-shell-agent) Claude shell worker | Puts a free model inside a Claude Code shell to do the heavy lifting | Radar |
-| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) Agent temp mail | Test inboxes for your own apps: receive codes, extract activation links | — |
-| [fish-tts-free](https://github.com/erick-hj010/fish-tts-free) Fish free TTS | s3-pro-free signup flow + calls, flagship model on the free tier | Limited window |
+| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) Home-broadband exit | VPN Gate nodes auto-turned into a never-dropping subscription (v0.6.0): scheduled refresh, IP-purity ranking, auto rotation, web workbench to filter/speed-test/switch/copy; five forms by what you own | Install first |
+| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) Headed browser | Real window + persistent login state (v0.2.4) — a stable login environment of her own, exit/language/timezone alignment self-check | Home broadband |
+| [free-ai-radar](https://github.com/erick-hj010/free-ai-radar) Free AI quota radar | What is free to claim right now (v0.3.5), card-required items flagged separately, list auto re-rendered daily so expired offers don't linger | Shell |
+| [claude-shell-agent](https://github.com/erick-hj010/claude-shell-agent) Claude shell worker | Puts a free model inside a Claude Code shell to do the heavy lifting (v0.1.4), four-tier mapping + smoke self-check | Radar |
+| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) Agent temp mail | Test inboxes for your own apps (v0.3.5): receive codes, extract activation links, mis-extraction limits stated plainly | — |
+| [fish-tts-free](https://github.com/erick-hj010/fish-tts-free) Fish free TTS | s3-pro-free signup flow + calls (v0.1.4), flagship model on the free tier; free window officially runs to 2026-12-31 — probe first after that, never silently switch to paid | Limited window |
 
 One workflow line: radar collects free quotas → pick a model with an
 Anthropic-compatible endpoint → install it into the shell with skills →
@@ -200,6 +200,8 @@ muse-self-guide/
 │   └── self-upgrade-ledger.md     # Self-upgrade ledger template (capability ledger cap-1.0.0)
 ├── examples/              # Anonymized samples: inventory / identity drafts / handoff / report / scenarios
 ├── assets/topology.png  # Topology diagram
+├── SECURITY.md       # Trust layer: zero-code statement, file list, read-only audit guide
+├── SHA256SUMS       # Checksums for every file in the repo
 ├── CHANGELOG.md
 └── LICENSE           # MIT
 ```

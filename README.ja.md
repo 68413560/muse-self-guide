@@ -12,7 +12,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/erick-hj010/muse-self-guide?style=flat-square)](https://github.com/erick-hj010/muse-self-guide/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.2-blue.svg?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.3-blue.svg?style=flat-square)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-npx%20skills%20add-green.svg?style=flat-square)](#インストール)
 
 </div>
@@ -99,12 +99,12 @@ Muse は Meta のパーソナルエージェントです（[muse.ai](https://mus
 
 | スキル | すること | 組み合わせ |
 |---|---|---|
-| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) 家庭回線出口 | 固定の住宅ネットワーク出口、入口を固定 | まず入れる |
-| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) ヘッド付きブラウザ | 実ウィンドウ＋ログイン状態の永続化、安定した自前のログイン環境 | 家庭回線と |
-| [free-ai-radar](https://github.com/erick-hj010/free-ai-radar) 無料AI枠レーダー | 今なにが無料で取れるか、カード必須は別枠で表示 | シェルと |
-| [claude-shell-agent](https://github.com/erick-hj010/claude-shell-agent) Claudeシェル作業モデル | 無料モデルを Claude Code のシェルに入れて重労働をさせる | レーダーと |
-| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) エージェント一時メール | 自作アプリのテスト用受信箱、認証コード受信と有効化リンク抽出 | — |
-| [fish-tts-free](https://github.com/erick-hj010/fish-tts-free) Fish無料音声合成 | s3-pro-free の登録フロー＋呼び出し、旗艦モデルの無料枠 | 期間限定 |
+| [vpngate-auto-sub](https://github.com/erick-hj010/vpngate-auto-sub) 家庭回線出口 | VPN Gate ノードを切れない購読に自動変換（v0.6.0）：定期更新、IP純度ランキング、自動交代、絞り込み/速度測定/切替/購読コピーの Web ワークベンチ付き。持ち物に応じ五形態 | まず入れる |
+| [agent-headed-browser](https://github.com/erick-hj010/agent-headed-browser) ヘッド付きブラウザ | 実ウィンドウ＋ログイン状態の永続化（v0.2.4）、安定した自前のログイン環境、出口/言語/タイムゾーン整合の自己点検付き | 家庭回線と |
+| [free-ai-radar](https://github.com/erick-hj010/free-ai-radar) 無料AI枠レーダー | 今なにが無料で取れるか（v0.3.5）、カード必須は別枠で表示、一覧は毎日自動再描画で期限切れの残留なし | シェルと |
+| [claude-shell-agent](https://github.com/erick-hj010/claude-shell-agent) Claudeシェル作業モデル | 無料モデルを Claude Code のシェルに入れて重労働をさせる（v0.1.4）、四段階マッピング＋スモーク自己点検 | レーダーと |
+| [agent-temp-mail](https://github.com/erick-hj010/agent-temp-mail) エージェント一時メール | 自作アプリのテスト用受信箱（v0.3.5）、認証コード受信と有効化リンク抽出、誤抽出の限界を明記 | — |
+| [fish-tts-free](https://github.com/erick-hj010/fish-tts-free) Fish無料音声合成 | s3-pro-free の登録フロー＋呼び出し（v0.1.4）、旗艦モデルの無料枠。無料期間は公式に 2026-12-31 まで——以降はまず疎通確認、黙って有料に切り替えない | 期間限定 |
 
 ワークフローは一本線：レーダーで無料枠を集める →
 Anthropic互換エンドポイントのあるモデルを選ぶ →
@@ -198,6 +198,8 @@ muse-self-guide/
 │   └── self-upgrade-ledger.md     # 自己アップグレード台帳の雛形（能力台帳 cap-1.0.0）
 ├── examples/              # 匿名化サンプル：棚卸し/身分草稿/引き継ぎ/報告/シナリオ
 ├── assets/topology.png  # トポロジー図
+├── SECURITY.md       # 信頼層：実行コードゼロ宣言、ファイル一覧、読み取り専用監査ガイド
+├── SHA256SUMS       # 全ファイルのチェックサム
 ├── CHANGELOG.md
 └── LICENSE           # MIT
 ```
